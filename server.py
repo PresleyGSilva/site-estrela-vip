@@ -5,7 +5,10 @@ import re
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 
 PORT = 8901
-ROOT = os.path.dirname(os.path.abspath(__file__))
+_HERE = os.path.dirname(os.path.abspath(__file__))
+_DIST = os.path.join(_HERE, "dist")
+# Serve a build do React (dist/); sem build, serve a pasta raiz.
+ROOT = _DIST if os.path.isdir(_DIST) else _HERE
 
 
 class RangeHandler(SimpleHTTPRequestHandler):
