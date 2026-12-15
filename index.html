@@ -50,7 +50,7 @@ a{color:inherit}
 .btn-sm{padding:10px 18px;font-size:12px}
 .btn .arw{font-weight:900}
 .hero{padding:52px 0 48px;overflow:hidden}
-.hero-grid{display:grid;gap:44px;align-items:center}
+.hero-grid{display:grid;gap:34px;align-items:center}
 .overline{font-size:12px;font-weight:800;letter-spacing:.24em;text-transform:uppercase;color:var(--yellow);margin-bottom:18px}
 .overline .st{margin-right:8px}
 h1{font-family:var(--disp);font-weight:400;font-size:clamp(46px,9vw,96px);line-height:.96;letter-spacing:.005em;text-transform:uppercase;margin-bottom:20px}
@@ -113,7 +113,7 @@ footer{border-top:1px solid var(--line);padding:34px 0 110px}
 .float-wa{position:fixed;right:18px;bottom:18px;z-index:150;display:flex;align-items:center;gap:10px;background:var(--wa);color:#062b16;text-decoration:none;font-weight:800;font-size:14px;letter-spacing:.05em;text-transform:uppercase;border-radius:12px;padding:15px 20px 15px 16px;box-shadow:0 10px 30px rgba(0,0,0,.55)}
 .float-wa svg{width:26px;height:26px}
 @media(min-width:760px){.nav{display:flex}.diff-grid{grid-template-columns:1fr 1fr;gap:0 36px}.foot-grid{grid-template-columns:1.2fr 1fr 1fr}}
-@media(min-width:1020px){.hero-grid{grid-template-columns:1.08fr .92fr}.visit-grid{grid-template-columns:1fr 1fr;align-items:start}}
+@media(min-width:1020px){.hero-grid{grid-template-columns:1.08fr .92fr;gap:0 44px}.hero-top{grid-column:1;grid-row:1;align-self:end}.hero-media{grid-column:2;grid-row:1/span 2;align-self:center}.hero-bottom{grid-column:1;grid-row:2;align-self:start}.visit-grid{grid-template-columns:1fr 1fr;align-items:start}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.marquee-track{animation:none}*{transition:none !important}}
 </style>
 </head>
@@ -134,17 +134,11 @@ footer{border-top:1px solid var(--line);padding:34px 0 110px}
 <main id="conteudo">
 <section class="hero" id="inicio">
 <div class="container hero-grid">
-<div>
+<div class="hero-top">
 <p class="overline"><span class="st">★</span>Assistência técnica — Bom Jesus da Lapa/BA</p>
 <h1>Celular quebrou? <span class="yl">A gente resolve.</span></h1>
-<p class="lead">Troca de tela, bateria, conector de carga e reparo em placa para <strong>Android e iPhone</strong>. E celulares novos com <strong>boleto em até 24x</strong>. Chama no WhatsApp e peça seu orçamento.</p>
-<div class="cta-row">
-<a class="btn btn-yellow" href="https://wa.me/5577998019815?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Estrela%20VIP%20Celulares%20e%20quero%20um%20or%C3%A7amento%20para%20o%20meu%20celular." target="_blank" rel="noopener">Pedir orçamento <span class="arw">→</span></a>
-<a class="btn btn-ghost" href="https://www.instagram.com/estrelavipoficial" target="_blank" rel="noopener">Instagram</a>
 </div>
-<p class="addr-line"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 21s-7-5.5-7-11a7 7 0 0114 0c0 5.5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>Av. Manoel Novais, 17 — Centro</p>
-</div>
-<aside id="video" aria-label="Vídeo de apresentação da loja">
+<aside id="video" class="hero-media" aria-label="Vídeo de apresentação da loja">
 <div class="video-wrap">
 <p class="video-tag">▶ A loja por dentro</p>
 <div class="video-frame">
@@ -154,6 +148,14 @@ footer{border-top:1px solid var(--line);padding:34px 0 110px}
 </div>
 </div>
 </aside>
+<div class="hero-bottom">
+<p class="lead">Troca de tela, bateria, conector de carga e reparo em placa para <strong>Android e iPhone</strong>. E celulares novos com <strong>boleto em até 24x</strong>. Chama no WhatsApp e peça seu orçamento.</p>
+<div class="cta-row">
+<a class="btn btn-yellow" href="https://wa.me/5577998019815?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Estrela%20VIP%20Celulares%20e%20quero%20um%20or%C3%A7amento%20para%20o%20meu%20celular." target="_blank" rel="noopener">Pedir orçamento <span class="arw">→</span></a>
+<a class="btn btn-ghost" href="https://www.instagram.com/estrelavipoficial" target="_blank" rel="noopener">Instagram</a>
+</div>
+<p class="addr-line"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 21s-7-5.5-7-11a7 7 0 0114 0c0 5.5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>Av. Manoel Novais, 17 — Centro</p>
+</div>
 </div>
 </section>
 <div class="marquee" aria-hidden="true"><div class="marquee-track"><span>Troca de tela ★ Bateria ★ Conector de carga ★ Reparo em placa ★ Android e iPhone ★ Boleto em até 24x ★&nbsp;</span><span>Troca de tela ★ Bateria ★ Conector de carga ★ Reparo em placa ★ Android e iPhone ★ Boleto em até 24x ★&nbsp;</span></div></div>
