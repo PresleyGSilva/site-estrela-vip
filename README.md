@@ -38,3 +38,10 @@ Desenvolvimento com recarregamento automático: `npm run dev` (porta 5173).
 
 Publique o conteúdo da pasta `dist/` (após `npm run build`) em qualquer
 hospedagem estática: Netlify, Vercel, GitHub Pages ou `public_html`.
+
+## SEO
+
+- `public/robots.txt` — libera o site para o Google.
+- `public/sitemap.xml` — mapa com a página inicial para o Search Console.
+- ⚠️ Depois de publicar, troque `https://www.estrelavipcelulares.com.br`
+  pelo domínio real nesses dois arquivos e rode `npm run build` de novo.

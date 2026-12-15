@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# TROQUE pelo dominio real depois de publicar o site:
+Sitemap: https://www.estrelavipcelulares.com.br/sitemap.xml
