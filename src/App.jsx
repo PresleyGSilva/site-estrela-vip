@@ -1,5 +1,6 @@
 import { useEffect } from "react";
 import LojaVideo from "./components/LojaVideo.jsx";
+import Depoimentos from "./components/Depoimentos.jsx";
 import {
   DIFERENCIAIS,
   INSTAGRAM,
@@ -88,6 +89,7 @@ export default function App() {
           <nav className="nav" aria-label="Navegação principal">
             <a href="#servicos">Serviços</a>
             <a href="#diferenciais">Diferenciais</a>
+            <a href="#depoimentos">Depoimentos</a>
             <a href="#video">Vídeo</a>
             <a href="#onde-estamos">Onde estamos</a>
           </nav>
@@ -218,6 +220,23 @@ export default function App() {
             </div>
           </div>
         </section>
+
+        <section className="block" id="depoimentos">
+          <div className="container">
+            <div className="sec-head">
+              <h2>
+                Quem passou <span className="yl">por aqui</span>
+              </h2>
+            </div>
+            <p className="sec-sub">
+              Depoimentos de clientes da Estrela VIP. Fez um serviço com a
+              gente? Conte sua experiência abaixo.
+            </p>
+            <Depoimentos />
+          </div>
+        </section>
+
+        <div className="hazard" aria-hidden="true"></div>
 
         <section className="block" id="onde-estamos">
           <div className="container visit-grid">
